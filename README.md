@@ -6,7 +6,7 @@ I'm a **policy researcher and data analyst** passionate about poverty reduction,
 
 I recently completed my **Master of Public Policy (MPP)** at the **University of Virginia (UVA)**, where I specialized in **quantitative methods, data analysis, and development policy**.
 
-My work bridges **rigorous analysis and policy relevance**. I use tools such as **R, Stata, SQL, and ArcGIS** to clean and analyze large datasets and translate complex findings into insights for policymakers, governments, and development partners.
+My work bridges **rigorous analysis and policy relevance**. I use tools such as **R, Stata, Python, and ArcGIS** to clean and analyze large datasets and translate complex findings into insights for policymakers, governments, and development partners.
 
 Originally from **Sudan**, I bring a perspective shaped by both the challenges of fragile states and the opportunities of inclusive development. I earned my **B.Sc. in Accounting and Finance** from the **University of Khartoum**, where I developed a strong foundation in economics, financial analysis, and quantitative methods.
 
